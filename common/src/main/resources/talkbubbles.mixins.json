@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.talkbubbles.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [],
+  "client": [
+    "AbstractClientPlayerEntityMixin",
+    "AvatarRendererMixin",
+    "AvatarRenderStateMixin",
+    "ChatComponentMixin",
+    "LivingEntityRendererMixin",
+    "accessor.AvatarRenderStateAccessor",
+    "accessor.RenderTypeInvoker"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

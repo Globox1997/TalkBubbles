@@ -1,6 +1,6 @@
 ### Added:
-- Neoforge support
-### Fixed:
 - 
+### Fixed:
+- Crash when a mannequin is rendered
 ### Changed:
-- Updated to mc 26.3
+- 
